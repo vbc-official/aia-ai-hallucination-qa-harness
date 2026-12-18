@@ -1,0 +1,17 @@
+{
+  "name": "aia-ai-hallucination-qa-harness",
+  "displayName": "Kiểm thử chống bịa đặt (Hallucination) và đánh giá chất lượng AI nội bộ",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/aia-ai-hallucination-qa-harness",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Kiểm thử chống bịa đặt (Hallucination) và đánh giá chất lượng AI nội bộ - Xây dựng bộ khung kiểm thử chất lượng AI tự động (LLM Evaluation Harness) để đo lường | AI Skill AI Agent & BI",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill aia-ai-hallucination-qa-harness cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho aia-ai-hallucination-qa-harness"
+  ]
+}
